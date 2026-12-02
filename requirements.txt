@@ -1,0 +1,6 @@
+fastapi==0.141.1
+uvicorn==0.52.1
+python-multipart==0.0.32
+ultralytics==8.4.212
+opencv-python==5.1.0.95
+imageio-ffmpeg==0.6.0
